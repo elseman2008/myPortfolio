@@ -1,0 +1,7 @@
+Replace this with your real resume PDF.
+
+1. Export your resume as a PDF.
+2. Name it "resume.pdf".
+3. Place it in the /public folder (same location as this file), replacing/alongside this placeholder.
+4. The "Download Resume" button in the Hero section already points to /resume.pdf — no code changes needed.
+5. You can delete this file once resume.pdf is in place.
